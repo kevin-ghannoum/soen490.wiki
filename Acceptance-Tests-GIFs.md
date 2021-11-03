@@ -1,4 +1,4 @@
-GIFs were made for those who cannot run the acceptance tests. Each GIF is linked to the Acceptance Test (AT-#) issues to be signed by the PO.
+GIFs were made for those who cannot run the acceptance tests. Each GIF is linked to the Acceptance Test (AT-#) issues to be signed by the project owner.
 
 * [US-1: Manage Task](#US-1)
 
