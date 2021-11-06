@@ -1,21 +1,39 @@
 GIFs were made for those who cannot run the acceptance tests. Each GIF is linked to the Acceptance Test (AT-#) issues to be signed by the project owner.
 
-* [US-1: Manage Task](#US-1)
-* [US-2: Create Business Account](#US-2)
-* [US-3: Create Client Account](#US-3)
-* [US-4: Create Employee Account](#US-4)
+* [US-1:As a user, I want to manage project ](#US-1)
+* [US-2: As a user, I want to create Business Account](#US-2)
+* [US-3:  As a user, I want to create Client Account](#US-3)
+* [US-4: As a user, I want to create Employee Account](#US-4)
+* [US-5: As a user, I want to login](#US-5)
+* [US-6: As a user, I want to log hours](#US-6)
 
 
-## US-1: Manage Task <a name="US-1" />
+## US-1: As a user, I want to manage project <a name="US-1" />
+Links to [AT-1](https://github.com/kevin-ghannoum/soen490/issues/71).
 
-Links to [AT-1](https://github.com/kevin-ghannoum/soen490/issues/70).
+### View project
+![View project](https://cdn.discordapp.com/attachments/484102130286854144/906378535969632356/viewProject.spec.js.gif)
 
-## US-2: Create Business Account <a name="US-2" />
+### Create project
+![Create projects](https://cdn.discordapp.com/attachments/484102130286854144/906378543586484274/createProject.spec.js.gif)
+
+### Edit project
+![Edit projects](https://cdn.discordapp.com/attachments/484102130286854144/906378543762636810/editProject.spec.js.gif)
+
+## US-2: As a user, I want to create Business Account <a name="US-2" />
 Links to [AT-2](https://github.com/kevin-ghannoum/soen490/issues/67).
 ![Create Employee Account](https://cdn.discordapp.com/attachments/905560097244213248/905560166601224202/createEmployeeAccount.spec.js.gif)
 
-## US-3: Create Client Account <a name="US-3" />
+## US-3: As a user, I want to create Client Account <a name="US-3" />
 Links to [AT-3](https://github.com/kevin-ghannoum/soen490/issues/72).![Create Client Account](https://cdn.discordapp.com/attachments/905560097244213248/905560162968948736/createClientAccount.spec.js.gif)
 
-## US-4: Create Employee Account <a name="US-4" />
+## US-4: As a user, I want to create Employee Account <a name="US-4" />
 Links to [AT-4](https://github.com/kevin-ghannoum/soen490/issues/68).![Create Business Account](https://cdn.discordapp.com/attachments/905560097244213248/905560167628804116/createBusinessAccount.spec.js.gif)
+
+## US-5: As a user, I want to login <a name="US-5" />
+Links to [AT-5](https://github.com/kevin-ghannoum/soen490/issues/99)
+![Login](https://cdn.discordapp.com/attachments/484102130286854144/906378542009450556/login.spec.js.gif)
+
+## US-6: As a user, I want to log hour <a name="US-6" />
+Links to [AT-6](https://github.com/kevin-ghannoum/soen490/issues/69)
+![Log hours](https://cdn.discordapp.com/attachments/484102130286854144/906378541392879677/logHours.spec.js.gif)
