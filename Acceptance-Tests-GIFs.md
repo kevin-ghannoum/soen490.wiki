@@ -1,6 +1,6 @@
 GIFs were made for those who cannot run the acceptance tests. Each GIF is linked to the Acceptance Test (AT-#) issues to be signed by the project owner.
 
-* [US-1:As a user, I want to manage project ](#US-1)
+* [US-1: As a user, I want to manage project](#US-1)
 * [US-2: As a user, I want to create Business Account](#US-2)
 * [US-3:  As a user, I want to create Client Account](#US-3)
 * [US-4: As a user, I want to create Employee Account](#US-4)
