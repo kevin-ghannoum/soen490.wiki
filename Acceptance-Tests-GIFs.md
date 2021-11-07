@@ -41,4 +41,12 @@ Links to [AT-6](https://github.com/kevin-ghannoum/soen490/issues/69)
 
 ## US-7: As a user, I want to manage task <a name="US-7" />
 Links to [AT-7](https://github.com/kevin-ghannoum/soen490/issues/70)
-![Log hours]()
+
+### Create task
+
+### Edit task
+
+### Delete task
+
+### View Task list
+
