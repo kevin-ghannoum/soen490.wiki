@@ -43,10 +43,13 @@ Links to [AT-6](https://github.com/kevin-ghannoum/soen490/issues/69)
 Links to [AT-7](https://github.com/kevin-ghannoum/soen490/issues/70)
 
 ### Create task
+![Create task](https://cdn.discordapp.com/attachments/484102130286854144/906977367094878318/createTask.spec.js.gif)
 
 ### Edit task
+![Edit task](https://cdn.discordapp.com/attachments/484102130286854144/906977371138170900/editTask.spec.js.gif)
 
 ### Delete task
+![Delete task](https://cdn.discordapp.com/attachments/484102130286854144/906977369112342628/deleteTask.spec.js.gif)
 
 ### View Task list
-
+![View task list](https://cdn.discordapp.com/attachments/484102130286854144/906977370077028483/taskList.spec.js.gif)
