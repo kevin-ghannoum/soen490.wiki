@@ -61,3 +61,9 @@ Links to [AT-8](https://github.com/kevin-ghannoum/soen490/issues/186)
 
 ## US-9: As a business owner, I want to view the logged hours/pay <a name="US-9" />
 Links to [AT-9](https://github.com/kevin-ghannoum/soen490/issues/185)
+
+### Edit Pays
+![Edit Pays](https://cdn.discordapp.com/attachments/905560097244213248/934911274863693824/editPay.spec.js.gif)
+
+### View Pays
+![View Pays](https://cdn.discordapp.com/attachments/905560097244213248/934911274549125120/viewPay.spec.js.gif)
