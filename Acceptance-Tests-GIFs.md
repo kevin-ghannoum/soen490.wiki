@@ -7,6 +7,8 @@ GIFs were made for those who cannot run the acceptance tests. Each GIF is linked
 * [US-5: As a user, I want to login](#US-5)
 * [US-6: As a user, I want to log hours](#US-6)
 * [US-7: As a user, I want to manage task](#US-7)
+* [US-8: As a user, I want to log calls and email](#US-8)
+* [US-9: As a business owner, I want to view the logged hours/pay](#US-9)
 
 
 ## US-1: As a user, I want to manage project <a name="US-1" />
@@ -53,3 +55,9 @@ Links to [AT-7](https://github.com/kevin-ghannoum/soen490/issues/70)
 
 ### View Task list
 ![View task list](https://cdn.discordapp.com/attachments/484102130286854144/906977370077028483/taskList.spec.js.gif)
+
+## US-8: As a user, I want to log calls and email <a name="US-8" />
+Links to [AT-8](https://github.com/kevin-ghannoum/soen490/issues/186)
+
+## US-9: As a business owner, I want to view the logged hours/pay <a name="US-9" />
+Links to [AT-9](https://github.com/kevin-ghannoum/soen490/issues/185)
