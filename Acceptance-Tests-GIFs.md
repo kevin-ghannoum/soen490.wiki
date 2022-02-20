@@ -83,4 +83,5 @@ Links to [AT-9](https://github.com/kevin-ghannoum/soen490/issues/185)
 ## US-10: As a business owner, I want to manage transactions <a name="US-10" />
 Links to [AT-10](https://github.com/kevin-ghannoum/soen490/issues/198)
 
+### View Single Project Transaction
 ![View Single Project Transaction](https://cdn.discordapp.com/attachments/798611451568586802/945037769883910154/ViewSingleProjectTransaction.gif)
