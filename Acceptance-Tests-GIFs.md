@@ -81,3 +81,5 @@ Links to [AT-9](https://github.com/kevin-ghannoum/soen490/issues/185)
 ![View Pays](https://cdn.discordapp.com/attachments/905560097244213248/934911274549125120/viewPay.spec.js.gif)
 
 ## US-10: As a business owner, I want to manage transactions <a name="US-10" />
+Links to [AT-10](https://github.com/kevin-ghannoum/soen490/issues/198)
+
