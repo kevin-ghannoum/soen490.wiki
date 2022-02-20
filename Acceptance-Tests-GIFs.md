@@ -9,7 +9,7 @@ GIFs were made for those who cannot run the acceptance tests. Each GIF is linked
 * [US-7: As a user, I want to manage task](#US-7)
 * [US-8: As a user, I want to log calls](#US-8)
 * [US-9: As a business owner, I want to view the logged hours/pay](#US-9)
-
+* [US-10: As a business owner, I want to manage transactions](#US-10)
 
 ## US-1: As a user, I want to manage project <a name="US-1" />
 Links to [AT-1](https://github.com/kevin-ghannoum/soen490/issues/71).
