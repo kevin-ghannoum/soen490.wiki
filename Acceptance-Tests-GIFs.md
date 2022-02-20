@@ -84,4 +84,4 @@ Links to [AT-9](https://github.com/kevin-ghannoum/soen490/issues/185)
 Links to [AT-10](https://github.com/kevin-ghannoum/soen490/issues/198)
 
 ### View Single Project Transaction
-![View Single Project Transaction](https://cdn.discordapp.com/attachments/798611451568586802/945037769883910154/ViewSingleProjectTransaction.gif)
+![View Single Project Transaction](https://media.discordapp.net/attachments/905560097244213248/945039153723240518/ViewSingleProjectTransaction.gif)
