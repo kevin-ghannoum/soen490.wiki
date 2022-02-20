@@ -85,3 +85,19 @@ Links to [AT-10](https://github.com/kevin-ghannoum/soen490/issues/198)
 
 ### View Single Project Transaction
 ![View Single Project Transaction](https://media.discordapp.net/attachments/905560097244213248/945039153723240518/ViewSingleProjectTransaction.gif)
+
+### Create Expense
+![Create Expense](https://media.discordapp.net/attachments/905560097244213248/945039153723240518/ViewSingleProjectTransaction.gif)
+
+### Create Production
+![Create Production](https://media.discordapp.net/attachments/905560097244213248/945039153723240518/ViewSingleProjectTransaction.gif)
+
+### Delete Expense
+![Delete Expense](https://media.discordapp.net/attachments/905560097244213248/945039153723240518/ViewSingleProjectTransaction.gif)
+
+### Delete Production
+![Delete Production](https://media.discordapp.net/attachments/905560097244213248/945039153723240518/ViewSingleProjectTransaction.gif)
+
+
+### View Single Project Transaction
+![View Single Project Transaction](https://media.discordapp.net/attachments/905560097244213248/945039153723240518/ViewSingleProjectTransaction.gif)
