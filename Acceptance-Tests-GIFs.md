@@ -10,6 +10,7 @@ GIFs were made for those who cannot run the acceptance tests. Each GIF is linked
 * [US-8: As a user, I want to log calls](#US-8)
 * [US-9: As a business owner, I want to view the logged hours/pay](#US-9)
 * [US-10: As a business owner, I want to manage transactions](#US-10)
+* [US-11: As a employee, I want to schedule a meeting](#US-11)
 
 ## US-1: As a user, I want to manage project <a name="US-1" />
 Links to [AT-1](https://github.com/kevin-ghannoum/soen490/issues/71).
@@ -103,3 +104,21 @@ Links to [AT-10](https://github.com/kevin-ghannoum/soen490/issues/198)
 
 ### Edit Production
 ![Edit Production](https://media.discordapp.net/attachments/905560097244213248/945039217103355944/editProduction.gif)
+
+## US-11: As an employee, I want to schedule a meeting <a name="US-11" />
+Links to [AT-11](https://app.zenhub.com/workspaces/soen490-61720658d01f520010f06c8c/issues/kevin-ghannoum/soen490/200)
+
+### Create a meeting
+![Create meeting](https://cdn.discordapp.com/attachments/905560097244213248/957404408268853258/2022-03-26_18-10-45.gif)
+
+### View a meeting
+![view meeting](https://cdn.discordapp.com/attachments/905560097244213248/957404407836848238/viewMeeting.spect.js.gif)
+
+### Confirm a meeting
+![Confirm meeting](https://cdn.discordapp.com/attachments/905560097244213248/957404406993788928/confirmMeeting.spec.js.gif)
+
+### Delete a meeting
+![Delete meeting](https://cdn.discordapp.com/attachments/905560097244213248/957404407232884736/deleteMeeting.spec.js.gif)
+
+### Edit a meeting
+![Edit meeting](https://cdn.discordapp.com/attachments/905560097244213248/957404407518068776/editMeeting.spec.js.gif)
