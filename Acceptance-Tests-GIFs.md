@@ -106,7 +106,7 @@ Links to [AT-10](https://github.com/kevin-ghannoum/soen490/issues/198)
 ![Edit Production](https://media.discordapp.net/attachments/905560097244213248/945039217103355944/editProduction.gif)
 
 ## US-11: As an employee, I want to schedule a meeting <a name="US-11" />
-Links to [AT-11](https://app.zenhub.com/workspaces/soen490-61720658d01f520010f06c8c/issues/kevin-ghannoum/soen490/200)
+Links to [AT-11](https://app.zenhub.com/workspaces/soen490-61720658d01f520010f06c8c/issues/kevin-ghannoum/soen490/261)
 
 ### Create a meeting
 ![Create meeting](https://cdn.discordapp.com/attachments/905560097244213248/957407825397694504/createMeeting.gif)
