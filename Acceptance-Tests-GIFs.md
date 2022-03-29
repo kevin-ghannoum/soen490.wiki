@@ -11,6 +11,7 @@ GIFs were made for those who cannot run the acceptance tests. Each GIF is linked
 * [US-9: As a business owner, I want to view the logged hours/pay](#US-9)
 * [US-10: As a business owner, I want to manage transactions](#US-10)
 * [US-11: As a employee, I want to schedule a meeting](#US-11)
+* [US-12: As an admin, I want to manage business](#US-12)
 
 ## US-1: As a user, I want to manage project <a name="US-1" />
 Links to [AT-1](https://github.com/kevin-ghannoum/soen490/issues/71).
@@ -122,3 +123,12 @@ Links to [AT-11](https://app.zenhub.com/workspaces/soen490-61720658d01f520010f06
 
 ### Edit a meeting
 ![Edit meeting](https://cdn.discordapp.com/attachments/905560097244213248/957404407518068776/editMeeting.spec.js.gif)
+
+## US-12: As an admin, I want to manage business<a name="US-12" />
+Links to [AT-12](https://app.zenhub.com/workspaces/soen490-61720658d01f520010f06c8c/issues/kevin-ghannoum/soen490/208)
+
+### Delete a business
+![Delete business](https://cdn.discordapp.com/attachments/905560097244213248/958229367278944306/deleteBusiness.spec.js.gif)
+
+### Edit a business
+![Edit business](https://cdn.discordapp.com/attachments/905560097244213248/958229452905676800/editBusiness.spec.js.gif)
