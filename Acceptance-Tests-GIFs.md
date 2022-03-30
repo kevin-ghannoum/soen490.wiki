@@ -135,4 +135,4 @@ Links to [AT-12](https://app.zenhub.com/workspaces/soen490-61720658d01f520010f06
 ![Edit business](https://cdn.discordapp.com/attachments/905560097244213248/958229452905676800/editBusiness.spec.js.gif)
 
 ## US-13: As a business owner, I want to view financials<a name="US-13" />
-![View Financials]https://media.discordapp.net/attachments/905560097244213248/958526490666991686/viewFinancials.gif
+![View Financials](https://cdn.discordapp.com/attachments/905560097244213248/958526490666991686/viewFinancials.gif)
