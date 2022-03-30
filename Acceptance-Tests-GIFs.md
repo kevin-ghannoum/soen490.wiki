@@ -10,7 +10,7 @@ GIFs were made for those who cannot run the acceptance tests. Each GIF is linked
 * [US-8: As a user, I want to log calls](#US-8)
 * [US-9: As a business owner, I want to view the logged hours/pay](#US-9)
 * [US-10: As a business owner, I want to manage transactions](#US-10)
-* [US-11: As a employee, I want to schedule a meeting](#US-11)
+* [US-11: As an employee, I want to schedule a meeting](#US-11)
 * [US-12: As an admin, I want to manage business](#US-12)
 * [US-13: As a business owner, I want to view financials](#US-13)
 
@@ -133,3 +133,6 @@ Links to [AT-12](https://app.zenhub.com/workspaces/soen490-61720658d01f520010f06
 
 ### Edit a business
 ![Edit business](https://cdn.discordapp.com/attachments/905560097244213248/958229452905676800/editBusiness.spec.js.gif)
+
+## US-13: As a business owner, I want to view financials<a name="US-13" />
+![View Financials]https://media.discordapp.net/attachments/905560097244213248/958526490666991686/viewFinancials.gif
