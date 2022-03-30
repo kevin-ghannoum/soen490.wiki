@@ -12,6 +12,7 @@ GIFs were made for those who cannot run the acceptance tests. Each GIF is linked
 * [US-10: As a business owner, I want to manage transactions](#US-10)
 * [US-11: As a employee, I want to schedule a meeting](#US-11)
 * [US-12: As an admin, I want to manage business](#US-12)
+* [US-13: As a business owner, I want to view financials](#US-13)
 
 ## US-1: As a user, I want to manage project <a name="US-1" />
 Links to [AT-1](https://github.com/kevin-ghannoum/soen490/issues/71).
