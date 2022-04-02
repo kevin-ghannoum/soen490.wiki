@@ -113,7 +113,7 @@ Links to [AT-10](https://github.com/kevin-ghannoum/soen490/issues/198)
 Links to [AT-11](https://app.zenhub.com/workspaces/soen490-61720658d01f520010f06c8c/issues/kevin-ghannoum/soen490/261)
 
 ### Create a meeting
-![Create meeting](https://cdn.discordapp.com/attachments/905560097244213248/957407825397694504/createMeeting.gif)
+![Create meeting](https://cdn.discordapp.com/attachments/905560097244213248/959964126921252895/createMeeting.gif)
 
 ### View a meeting
 ![view meeting](https://cdn.discordapp.com/attachments/905560097244213248/957404407836848238/viewMeeting.spect.js.gif)
