@@ -13,6 +13,8 @@ GIFs were made for those who cannot run the acceptance tests. Each GIF is linked
 * [US-11: As an employee, I want to schedule a meeting](#US-11)
 * [US-12: As an admin, I want to manage business](#US-12)
 * [US-13: As a business owner, I want to view financials](#US-13)
+* [US-14: As a user, I want to see general questions that other users have (FAQ)](#US-14)
+
 
 ## US-1: As a user, I want to manage project <a name="US-1" />
 Links to [AT-1](https://github.com/kevin-ghannoum/soen490/issues/71).
@@ -138,3 +140,9 @@ Links to [AT-12](https://app.zenhub.com/workspaces/soen490-61720658d01f520010f06
 
 ### View Financials
 ![View Financials](https://cdn.discordapp.com/attachments/905560097244213248/958526490666991686/viewFinancials.gif)
+
+## US-14: As a user, I want to see general questions that other users have (FAQ) <a name="US-14" />
+Links to [AT-14](https://github.com/kevin-ghannoum/soen490/issues/264)
+
+### View FAQ page
+![View FAQ page](https://cdn.discordapp.com/attachments/905560097244213248/959438217151647774/viewFAQ.spec.js.gif)
